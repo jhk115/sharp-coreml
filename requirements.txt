@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision>=0.15.0
+timm>=0.9.0
+coremltools>=8.0
+numpy>=1.21.0
+pillow>=9.0.0
+plyfile>=1.0.0
+scipy>=1.10.0
+pillow-heif>=0.10.0
